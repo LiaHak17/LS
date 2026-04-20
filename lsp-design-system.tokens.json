@@ -1,0 +1,1114 @@
+{
+  "value": {
+    "colour": {
+      "core": {
+        "midnight": {
+          "$type": "color",
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [0.02745, 0.06275, 0.09804],
+            "alpha": 1,
+            "hex": "#071019"
+          },
+          "$extensions": {
+            "com.figma.scopes": ["FRAME_FILL", "SHAPE_FILL", "STROKE_COLOR"]
+          }
+        },
+        "deep-navy": {
+          "$type": "color",
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [0.10196, 0.18039, 0.26667],
+            "alpha": 1,
+            "hex": "#1A2E44"
+          },
+          "$extensions": {
+            "com.figma.scopes": ["FRAME_FILL", "SHAPE_FILL", "STROKE_COLOR"]
+          }
+        },
+        "navy-2": {
+          "$type": "color",
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [0.06275, 0.12549, 0.21961],
+            "alpha": 1,
+            "hex": "#102038"
+          },
+          "$extensions": {
+            "com.figma.scopes": ["FRAME_FILL", "SHAPE_FILL", "STROKE_COLOR"]
+          }
+        },
+        "solar-gold": {
+          "$type": "color",
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [0.90980, 0.62745, 0.12549],
+            "alpha": 1,
+            "hex": "#E8A020"
+          },
+          "$extensions": {
+            "com.figma.scopes": ["FRAME_FILL", "SHAPE_FILL", "STROKE_COLOR", "TEXT_FILL"]
+          }
+        },
+        "gold-light": {
+          "$type": "color",
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [0.96078, 0.78431, 0.41569],
+            "alpha": 1,
+            "hex": "#F5C86A"
+          },
+          "$extensions": {
+            "com.figma.scopes": ["FRAME_FILL", "SHAPE_FILL", "TEXT_FILL"]
+          }
+        },
+        "bioluminescent": {
+          "$type": "color",
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [0.11373, 0.61961, 0.45882],
+            "alpha": 1,
+            "hex": "#1D9E75"
+          },
+          "$extensions": {
+            "com.figma.scopes": ["FRAME_FILL", "SHAPE_FILL", "STROKE_COLOR", "TEXT_FILL"]
+          }
+        },
+        "parchment": {
+          "$type": "color",
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [0.94118, 0.92157, 0.87843],
+            "alpha": 1,
+            "hex": "#F0EBE0"
+          },
+          "$extensions": {
+            "com.figma.scopes": ["TEXT_FILL", "FRAME_FILL", "SHAPE_FILL"]
+          }
+        },
+        "muted": {
+          "$type": "color",
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [0.56078, 0.64706, 0.73725],
+            "alpha": 1,
+            "hex": "#8FA5BC"
+          },
+          "$extensions": {
+            "com.figma.scopes": ["TEXT_FILL", "STROKE_COLOR"]
+          }
+        },
+        "white": {
+          "$type": "color",
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [1, 1, 1],
+            "alpha": 1,
+            "hex": "#FFFFFF"
+          },
+          "$extensions": {
+            "com.figma.scopes": ["ALL_SCOPES"]
+          }
+        },
+        "black": {
+          "$type": "color",
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [0, 0, 0],
+            "alpha": 1,
+            "hex": "#000000"
+          },
+          "$extensions": {
+            "com.figma.scopes": ["ALL_SCOPES"]
+          }
+        }
+      },
+      "semantic": {
+        "background": {
+          "page": {
+            "$type": "color",
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [0.02745, 0.06275, 0.09804],
+              "alpha": 1,
+              "hex": "#071019"
+            },
+            "$extensions": {
+              "com.figma.scopes": ["FRAME_FILL", "SHAPE_FILL"],
+              "com.figma.aliasData": {
+                "targetVariableName": "colour/core/midnight"
+              }
+            }
+          },
+          "card": {
+            "$type": "color",
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [0.10196, 0.18039, 0.26667],
+              "alpha": 1,
+              "hex": "#1A2E44"
+            },
+            "$extensions": {
+              "com.figma.scopes": ["FRAME_FILL", "SHAPE_FILL"],
+              "com.figma.aliasData": {
+                "targetVariableName": "colour/core/deep-navy"
+              }
+            }
+          },
+          "card-pressed": {
+            "$type": "color",
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [0.06275, 0.12549, 0.21961],
+              "alpha": 1,
+              "hex": "#102038"
+            },
+            "$extensions": {
+              "com.figma.scopes": ["FRAME_FILL", "SHAPE_FILL"],
+              "com.figma.aliasData": {
+                "targetVariableName": "colour/core/navy-2"
+              }
+            }
+          }
+        },
+        "text": {
+          "primary": {
+            "$type": "color",
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [0.94118, 0.92157, 0.87843],
+              "alpha": 1,
+              "hex": "#F0EBE0"
+            },
+            "$extensions": {
+              "com.figma.scopes": ["TEXT_FILL"],
+              "com.figma.aliasData": {
+                "targetVariableName": "colour/core/parchment"
+              }
+            }
+          },
+          "secondary": {
+            "$type": "color",
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [0.56078, 0.64706, 0.73725],
+              "alpha": 1,
+              "hex": "#8FA5BC"
+            },
+            "$extensions": {
+              "com.figma.scopes": ["TEXT_FILL"],
+              "com.figma.aliasData": {
+                "targetVariableName": "colour/core/muted"
+              }
+            }
+          },
+          "on-accent": {
+            "$type": "color",
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [0.02745, 0.06275, 0.09804],
+              "alpha": 1,
+              "hex": "#071019"
+            },
+            "$extensions": {
+              "com.figma.scopes": ["TEXT_FILL"],
+              "com.figma.aliasData": {
+                "targetVariableName": "colour/core/midnight"
+              }
+            }
+          }
+        },
+        "accent": {
+          "cta": {
+            "$type": "color",
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [0.90980, 0.62745, 0.12549],
+              "alpha": 1,
+              "hex": "#E8A020"
+            },
+            "$extensions": {
+              "com.figma.scopes": ["FRAME_FILL", "SHAPE_FILL", "TEXT_FILL"],
+              "com.figma.aliasData": {
+                "targetVariableName": "colour/core/solar-gold"
+              }
+            }
+          },
+          "cta-secondary": {
+            "$type": "color",
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [0.96078, 0.78431, 0.41569],
+              "alpha": 1,
+              "hex": "#F5C86A"
+            },
+            "$extensions": {
+              "com.figma.scopes": ["TEXT_FILL", "SHAPE_FILL"],
+              "com.figma.aliasData": {
+                "targetVariableName": "colour/core/gold-light"
+              }
+            }
+          },
+          "success": {
+            "$type": "color",
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [0.11373, 0.61961, 0.45882],
+              "alpha": 1,
+              "hex": "#1D9E75"
+            },
+            "$extensions": {
+              "com.figma.scopes": ["FRAME_FILL", "SHAPE_FILL", "TEXT_FILL", "STROKE_COLOR"],
+              "com.figma.aliasData": {
+                "targetVariableName": "colour/core/bioluminescent"
+              }
+            }
+          }
+        },
+        "border": {
+          "subtle": {
+            "$type": "color",
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [0.56078, 0.64706, 0.73725],
+              "alpha": 0.15,
+              "hex": "#8FA5BC"
+            },
+            "$extensions": {
+              "com.figma.scopes": ["STROKE_COLOR"]
+            }
+          },
+          "card-highlight": {
+            "$type": "color",
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [0.90980, 0.62745, 0.12549],
+              "alpha": 1,
+              "hex": "#E8A020"
+            },
+            "$extensions": {
+              "com.figma.scopes": ["STROKE_COLOR"],
+              "com.figma.aliasData": {
+                "targetVariableName": "colour/core/solar-gold"
+              }
+            }
+          }
+        }
+      }
+    },
+    "spacing scale": {
+      "0": {
+        "$type": "number",
+        "$value": 0,
+        "$extensions": {
+          "com.figma.scopes": ["GAP", "FRAME_GAP"]
+        }
+      },
+      "xs": {
+        "$type": "number",
+        "$value": 8,
+        "$extensions": {
+          "com.figma.scopes": ["GAP", "FRAME_GAP"]
+        }
+      },
+      "sm": {
+        "$type": "number",
+        "$value": 16,
+        "$extensions": {
+          "com.figma.scopes": ["GAP", "FRAME_GAP"]
+        }
+      },
+      "md": {
+        "$type": "number",
+        "$value": 24,
+        "$extensions": {
+          "com.figma.scopes": ["GAP", "FRAME_GAP"]
+        }
+      },
+      "lg": {
+        "$type": "number",
+        "$value": 48,
+        "$extensions": {
+          "com.figma.scopes": ["GAP", "FRAME_GAP"]
+        }
+      },
+      "xl": {
+        "$type": "number",
+        "$value": 80,
+        "$extensions": {
+          "com.figma.scopes": ["GAP", "FRAME_GAP"]
+        }
+      },
+      "2xl": {
+        "$type": "number",
+        "$value": 96,
+        "$extensions": {
+          "com.figma.scopes": ["GAP", "FRAME_GAP"]
+        }
+      }
+    },
+    "font": {
+      "text": {
+        "label": {
+          "font-size": {
+            "$type": "number",
+            "$value": 11,
+            "$extensions": {
+              "com.figma.scopes": ["FONT_SIZE"]
+            }
+          },
+          "line-height": {
+            "$type": "number",
+            "$value": 12,
+            "$extensions": {
+              "com.figma.scopes": ["LINE_HEIGHT"]
+            }
+          }
+        },
+        "caption": {
+          "font-size": {
+            "$type": "number",
+            "$value": 13,
+            "$extensions": {
+              "com.figma.scopes": ["FONT_SIZE"]
+            }
+          },
+          "line-height": {
+            "$type": "number",
+            "$value": 18,
+            "$extensions": {
+              "com.figma.scopes": ["LINE_HEIGHT"]
+            }
+          }
+        },
+        "body-sm": {
+          "font-size": {
+            "$type": "number",
+            "$value": 15,
+            "$extensions": {
+              "com.figma.scopes": ["FONT_SIZE"]
+            }
+          },
+          "line-height": {
+            "$type": "number",
+            "$value": 24,
+            "$extensions": {
+              "com.figma.scopes": ["LINE_HEIGHT"]
+            }
+          }
+        },
+        "body": {
+          "font-size": {
+            "$type": "number",
+            "$value": 16,
+            "$extensions": {
+              "com.figma.scopes": ["FONT_SIZE"]
+            }
+          },
+          "line-height": {
+            "$type": "number",
+            "$value": 26,
+            "$extensions": {
+              "com.figma.scopes": ["LINE_HEIGHT"]
+            }
+          }
+        },
+        "body-lg": {
+          "font-size": {
+            "$type": "number",
+            "$value": 18,
+            "$extensions": {
+              "com.figma.scopes": ["FONT_SIZE"]
+            }
+          },
+          "line-height": {
+            "$type": "number",
+            "$value": 29,
+            "$extensions": {
+              "com.figma.scopes": ["LINE_HEIGHT"]
+            }
+          }
+        },
+        "card-headline": {
+          "font-size": {
+            "$type": "number",
+            "$value": 17,
+            "$extensions": {
+              "com.figma.scopes": ["FONT_SIZE"]
+            }
+          },
+          "line-height": {
+            "$type": "number",
+            "$value": 25,
+            "$extensions": {
+              "com.figma.scopes": ["LINE_HEIGHT"]
+            }
+          }
+        },
+        "sub-heading": {
+          "font-size": {
+            "$type": "number",
+            "$value": 24,
+            "$extensions": {
+              "com.figma.scopes": ["FONT_SIZE"]
+            }
+          },
+          "line-height": {
+            "$type": "number",
+            "$value": 30,
+            "$extensions": {
+              "com.figma.scopes": ["LINE_HEIGHT"]
+            }
+          }
+        },
+        "section-sm": {
+          "font-size": {
+            "$type": "number",
+            "$value": 32,
+            "$extensions": {
+              "com.figma.scopes": ["FONT_SIZE"]
+            }
+          },
+          "line-height": {
+            "$type": "number",
+            "$value": 38,
+            "$extensions": {
+              "com.figma.scopes": ["LINE_HEIGHT"]
+            }
+          }
+        },
+        "section": {
+          "font-size": {
+            "$type": "number",
+            "$value": 40,
+            "$extensions": {
+              "com.figma.scopes": ["FONT_SIZE"]
+            }
+          },
+          "line-height": {
+            "$type": "number",
+            "$value": 46,
+            "$extensions": {
+              "com.figma.scopes": ["LINE_HEIGHT"]
+            }
+          }
+        },
+        "section-lg": {
+          "font-size": {
+            "$type": "number",
+            "$value": 48,
+            "$extensions": {
+              "com.figma.scopes": ["FONT_SIZE"]
+            }
+          },
+          "line-height": {
+            "$type": "number",
+            "$value": 55,
+            "$extensions": {
+              "com.figma.scopes": ["LINE_HEIGHT"]
+            }
+          }
+        },
+        "hero": {
+          "font-size": {
+            "$type": "number",
+            "$value": 64,
+            "$extensions": {
+              "com.figma.scopes": ["FONT_SIZE"]
+            }
+          },
+          "line-height": {
+            "$type": "number",
+            "$value": 70,
+            "$extensions": {
+              "com.figma.scopes": ["LINE_HEIGHT"]
+            }
+          }
+        },
+        "hero-xl": {
+          "font-size": {
+            "$type": "number",
+            "$value": 72,
+            "$extensions": {
+              "com.figma.scopes": ["FONT_SIZE"]
+            }
+          },
+          "line-height": {
+            "$type": "number",
+            "$value": 79,
+            "$extensions": {
+              "com.figma.scopes": ["LINE_HEIGHT"]
+            }
+          }
+        }
+      },
+      "font-family": {
+        "font-sans": {
+          "$type": "string",
+          "$value": "Inter",
+          "$extensions": {
+            "com.figma.scopes": ["FONT_FAMILY"],
+            "com.figma.type": "string"
+          }
+        },
+        "font-mono": {
+          "$type": "string",
+          "$value": "JetBrains Mono",
+          "$extensions": {
+            "com.figma.scopes": ["FONT_FAMILY"],
+            "com.figma.type": "string"
+          }
+        }
+      },
+      "font-weight": {
+        "regular": {
+          "$type": "number",
+          "$value": 400,
+          "$extensions": {
+            "com.figma.scopes": ["FONT_STYLE"]
+          }
+        },
+        "semibold": {
+          "$type": "number",
+          "$value": 600,
+          "$extensions": {
+            "com.figma.scopes": ["FONT_STYLE"]
+          }
+        },
+        "bold": {
+          "$type": "number",
+          "$value": 700,
+          "$extensions": {
+            "com.figma.scopes": ["FONT_STYLE"]
+          }
+        }
+      },
+      "letter-spacing": {
+        "default": {
+          "$type": "number",
+          "$value": 0,
+          "$extensions": {
+            "com.figma.scopes": ["LETTER_SPACING"]
+          }
+        },
+        "label": {
+          "$type": "number",
+          "$value": 6,
+          "$extensions": {
+            "com.figma.scopes": ["LETTER_SPACING"]
+          }
+        },
+        "eyebrow": {
+          "$type": "number",
+          "$value": 8,
+          "$extensions": {
+            "com.figma.scopes": ["LETTER_SPACING"]
+          }
+        }
+      }
+    },
+    "radius": {
+      "no-radius": {
+        "$type": "number",
+        "$value": 0,
+        "$extensions": {
+          "com.figma.scopes": ["CORNER_RADIUS"]
+        }
+      },
+      "tag": {
+        "$type": "number",
+        "$value": 3,
+        "$extensions": {
+          "com.figma.scopes": ["CORNER_RADIUS"]
+        }
+      },
+      "card": {
+        "$type": "number",
+        "$value": 12,
+        "$extensions": {
+          "com.figma.scopes": ["CORNER_RADIUS"]
+        }
+      },
+      "card-lg": {
+        "$type": "number",
+        "$value": 16,
+        "$extensions": {
+          "com.figma.scopes": ["CORNER_RADIUS"]
+        }
+      },
+      "button": {
+        "$type": "number",
+        "$value": 24,
+        "$extensions": {
+          "com.figma.scopes": ["CORNER_RADIUS"]
+        }
+      },
+      "button-pill": {
+        "$type": "number",
+        "$value": 28,
+        "$extensions": {
+          "com.figma.scopes": ["CORNER_RADIUS"]
+        }
+      },
+      "pill": {
+        "$type": "number",
+        "$value": 9999,
+        "$extensions": {
+          "com.figma.scopes": ["CORNER_RADIUS"]
+        }
+      }
+    },
+    "shadow": {
+      "card-sm": {
+        "offset-x": {
+          "$type": "number",
+          "$value": 0,
+          "$extensions": {
+            "com.figma.scopes": ["EFFECT_FLOAT"]
+          }
+        },
+        "offset-y": {
+          "$type": "number",
+          "$value": 2,
+          "$extensions": {
+            "com.figma.scopes": ["EFFECT_FLOAT"]
+          }
+        },
+        "blur-radius": {
+          "$type": "number",
+          "$value": 8,
+          "$extensions": {
+            "com.figma.scopes": ["EFFECT_FLOAT"]
+          }
+        },
+        "spread-radius": {
+          "$type": "number",
+          "$value": 0,
+          "$extensions": {
+            "com.figma.scopes": ["EFFECT_FLOAT"]
+          }
+        },
+        "Color": {
+          "$type": "color",
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [0, 0, 0],
+            "alpha": 0.24,
+            "hex": "#000000"
+          },
+          "$extensions": {
+            "com.figma.scopes": ["ALL_SCOPES"]
+          }
+        }
+      },
+      "card-md": {
+        "offset-x": {
+          "$type": "number",
+          "$value": 0,
+          "$extensions": {
+            "com.figma.scopes": ["EFFECT_FLOAT"]
+          }
+        },
+        "offset-y": {
+          "$type": "number",
+          "$value": 4,
+          "$extensions": {
+            "com.figma.scopes": ["EFFECT_FLOAT"]
+          }
+        },
+        "blur-radius": {
+          "$type": "number",
+          "$value": 16,
+          "$extensions": {
+            "com.figma.scopes": ["EFFECT_FLOAT"]
+          }
+        },
+        "spread-radius": {
+          "$type": "number",
+          "$value": -2,
+          "$extensions": {
+            "com.figma.scopes": ["EFFECT_FLOAT"]
+          }
+        },
+        "Color": {
+          "$type": "color",
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [0, 0, 0],
+            "alpha": 0.32,
+            "hex": "#000000"
+          },
+          "$extensions": {
+            "com.figma.scopes": ["ALL_SCOPES"]
+          }
+        }
+      },
+      "card-gold-glow": {
+        "offset-x": {
+          "$type": "number",
+          "$value": 0,
+          "$extensions": {
+            "com.figma.scopes": ["EFFECT_FLOAT"]
+          }
+        },
+        "offset-y": {
+          "$type": "number",
+          "$value": 0,
+          "$extensions": {
+            "com.figma.scopes": ["EFFECT_FLOAT"]
+          }
+        },
+        "blur-radius": {
+          "$type": "number",
+          "$value": 24,
+          "$extensions": {
+            "com.figma.scopes": ["EFFECT_FLOAT"]
+          }
+        },
+        "spread-radius": {
+          "$type": "number",
+          "$value": -4,
+          "$extensions": {
+            "com.figma.scopes": ["EFFECT_FLOAT"]
+          }
+        },
+        "Color": {
+          "$type": "color",
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [0.90980, 0.62745, 0.12549],
+            "alpha": 0.2,
+            "hex": "#E8A020"
+          },
+          "$extensions": {
+            "com.figma.scopes": ["ALL_SCOPES"]
+          }
+        }
+      },
+      "card-teal-glow": {
+        "offset-x": {
+          "$type": "number",
+          "$value": 0,
+          "$extensions": {
+            "com.figma.scopes": ["EFFECT_FLOAT"]
+          }
+        },
+        "offset-y": {
+          "$type": "number",
+          "$value": 0,
+          "$extensions": {
+            "com.figma.scopes": ["EFFECT_FLOAT"]
+          }
+        },
+        "blur-radius": {
+          "$type": "number",
+          "$value": 24,
+          "$extensions": {
+            "com.figma.scopes": ["EFFECT_FLOAT"]
+          }
+        },
+        "spread-radius": {
+          "$type": "number",
+          "$value": -4,
+          "$extensions": {
+            "com.figma.scopes": ["EFFECT_FLOAT"]
+          }
+        },
+        "Color": {
+          "$type": "color",
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [0.11373, 0.61961, 0.45882],
+            "alpha": 0.2,
+            "hex": "#1D9E75"
+          },
+          "$extensions": {
+            "com.figma.scopes": ["ALL_SCOPES"]
+          }
+        }
+      }
+    },
+    "component": {
+      "button": {
+        "primary": {
+          "background": {
+            "$type": "color",
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [0.90980, 0.62745, 0.12549],
+              "alpha": 1,
+              "hex": "#E8A020"
+            },
+            "$extensions": {
+              "com.figma.scopes": ["FRAME_FILL"],
+              "com.figma.aliasData": {
+                "targetVariableName": "colour/core/solar-gold"
+              }
+            }
+          },
+          "text": {
+            "$type": "color",
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [0.02745, 0.06275, 0.09804],
+              "alpha": 1,
+              "hex": "#071019"
+            },
+            "$extensions": {
+              "com.figma.scopes": ["TEXT_FILL"],
+              "com.figma.aliasData": {
+                "targetVariableName": "colour/core/midnight"
+              }
+            }
+          },
+          "radius": {
+            "$type": "number",
+            "$value": 28,
+            "$extensions": {
+              "com.figma.scopes": ["CORNER_RADIUS"],
+              "com.figma.aliasData": {
+                "targetVariableName": "radius/button-pill"
+              }
+            }
+          },
+          "height": {
+            "$type": "number",
+            "$value": 52,
+            "$extensions": {
+              "com.figma.scopes": ["HEIGHT"]
+            }
+          }
+        },
+        "secondary": {
+          "background": {
+            "$type": "color",
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [0.10196, 0.18039, 0.26667],
+              "alpha": 1,
+              "hex": "#1A2E44"
+            },
+            "$extensions": {
+              "com.figma.scopes": ["FRAME_FILL"],
+              "com.figma.aliasData": {
+                "targetVariableName": "colour/core/deep-navy"
+              }
+            }
+          },
+          "text": {
+            "$type": "color",
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [0.94118, 0.92157, 0.87843],
+              "alpha": 1,
+              "hex": "#F0EBE0"
+            },
+            "$extensions": {
+              "com.figma.scopes": ["TEXT_FILL"],
+              "com.figma.aliasData": {
+                "targetVariableName": "colour/core/parchment"
+              }
+            }
+          },
+          "radius": {
+            "$type": "number",
+            "$value": 24,
+            "$extensions": {
+              "com.figma.scopes": ["CORNER_RADIUS"],
+              "com.figma.aliasData": {
+                "targetVariableName": "radius/button"
+              }
+            }
+          },
+          "height": {
+            "$type": "number",
+            "$value": 48,
+            "$extensions": {
+              "com.figma.scopes": ["HEIGHT"]
+            }
+          }
+        },
+        "ghost": {
+          "border": {
+            "$type": "color",
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [0.90980, 0.62745, 0.12549],
+              "alpha": 1,
+              "hex": "#E8A020"
+            },
+            "$extensions": {
+              "com.figma.scopes": ["STROKE_COLOR"],
+              "com.figma.aliasData": {
+                "targetVariableName": "colour/core/solar-gold"
+              }
+            }
+          },
+          "text": {
+            "$type": "color",
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [0.90980, 0.62745, 0.12549],
+              "alpha": 1,
+              "hex": "#E8A020"
+            },
+            "$extensions": {
+              "com.figma.scopes": ["TEXT_FILL"],
+              "com.figma.aliasData": {
+                "targetVariableName": "colour/core/solar-gold"
+              }
+            }
+          },
+          "radius": {
+            "$type": "number",
+            "$value": 24,
+            "$extensions": {
+              "com.figma.scopes": ["CORNER_RADIUS"],
+              "com.figma.aliasData": {
+                "targetVariableName": "radius/button"
+              }
+            }
+          },
+          "height": {
+            "$type": "number",
+            "$value": 48,
+            "$extensions": {
+              "com.figma.scopes": ["HEIGHT"]
+            }
+          }
+        }
+      },
+      "card": {
+        "background": {
+          "$type": "color",
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [0.10196, 0.18039, 0.26667],
+            "alpha": 1,
+            "hex": "#1A2E44"
+          },
+          "$extensions": {
+            "com.figma.scopes": ["FRAME_FILL"],
+            "com.figma.aliasData": {
+              "targetVariableName": "colour/core/deep-navy"
+            }
+          }
+        },
+        "border": {
+          "$type": "color",
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [0.56078, 0.64706, 0.73725],
+            "alpha": 0.15,
+            "hex": "#8FA5BC"
+          },
+          "$extensions": {
+            "com.figma.scopes": ["STROKE_COLOR"]
+          }
+        },
+        "border-active": {
+          "$type": "color",
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [0.90980, 0.62745, 0.12549],
+            "alpha": 1,
+            "hex": "#E8A020"
+          },
+          "$extensions": {
+            "com.figma.scopes": ["STROKE_COLOR"],
+            "com.figma.aliasData": {
+              "targetVariableName": "colour/core/solar-gold"
+            }
+          }
+        },
+        "radius": {
+          "$type": "number",
+          "$value": 12,
+          "$extensions": {
+            "com.figma.scopes": ["CORNER_RADIUS"],
+            "com.figma.aliasData": {
+              "targetVariableName": "radius/card"
+            }
+          }
+        },
+        "padding-h": {
+          "$type": "number",
+          "$value": 20,
+          "$extensions": {
+            "com.figma.scopes": ["FRAME_GAP"]
+          }
+        },
+        "padding-v": {
+          "$type": "number",
+          "$value": 16,
+          "$extensions": {
+            "com.figma.scopes": ["FRAME_GAP"]
+          }
+        }
+      },
+      "tag": {
+        "radius": {
+          "$type": "number",
+          "$value": 3,
+          "$extensions": {
+            "com.figma.scopes": ["CORNER_RADIUS"],
+            "com.figma.aliasData": {
+              "targetVariableName": "radius/tag"
+            }
+          }
+        },
+        "padding-h": {
+          "$type": "number",
+          "$value": 9,
+          "$extensions": {
+            "com.figma.scopes": ["FRAME_GAP"]
+          }
+        },
+        "padding-v": {
+          "$type": "number",
+          "$value": 3,
+          "$extensions": {
+            "com.figma.scopes": ["FRAME_GAP"]
+          }
+        },
+        "font-size": {
+          "$type": "number",
+          "$value": 11,
+          "$extensions": {
+            "com.figma.scopes": ["FONT_SIZE"]
+          }
+        }
+      }
+    },
+    "layout": {
+      "max-width": {
+        "$type": "number",
+        "$value": 1920,
+        "$extensions": {
+          "com.figma.scopes": ["WIDTH_HEIGHT"]
+        }
+      },
+      "inner-max-width": {
+        "$type": "number",
+        "$value": 1760,
+        "$extensions": {
+          "com.figma.scopes": ["WIDTH_HEIGHT"]
+        }
+      },
+      "gutter": {
+        "$type": "number",
+        "$value": 80,
+        "$extensions": {
+          "com.figma.scopes": ["FRAME_GAP"]
+        }
+      },
+      "mobile-breakpoint": {
+        "$type": "number",
+        "$value": 390,
+        "$extensions": {
+          "com.figma.scopes": ["WIDTH_HEIGHT"]
+        }
+      }
+    }
+  }
+}
